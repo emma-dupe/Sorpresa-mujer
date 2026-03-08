@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Día de la Mujer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+overflow:hidden;
+background:#f7ecec;
+}
+
+/* páginas */
+
+.page{
+position:absolute;
+width:100%;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+box-sizing:border-box;
+transition:1s;
+}
+
+#p2,#p3{
+transform:translateX(100%);
+}
+
+/* títulos */
+
+.title{
+font-family:'Great Vibes';
+font-size:60px;
+color:#b03060;
+}
+
+/* texto */
+
+.text{
+max-width:700px;
+font-size:20px;
+margin-top:20px;
+line-height:1.6;
+}
+
+/* botón */
+
+.next{
+margin-top:40px;
+font-size:40px;
+cursor:pointer;
+animation:move 1.5s infinite;
+}
+
+@keyframes move{
+0%{transform:translateX(0)}
+50%{transform:translateX(12px)}
+100%{transform:translateX(0)}
+}
+
+/* galería */
+
+.gallery{
+display:flex;
+gap:20px;
+margin-top:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.photo{
+background:white;
+padding:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+transform:rotate(-3deg);
+}
+
+.photo:nth-child(2){
+transform:rotate(3deg);
+}
+
+.photo img{
+width:180px;
+height:auto;
+}
+
+/* página final fondo */
+
+#p3{
+background-image:url('fondo.jpg');
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.55);
+width:100%;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+box-sizing:border-box;
+}
+
+/* corazones */
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+100%{transform:translateY(-120vh)}
+}
+
+/* pétalos */
+
+.petal{
+position:fixed;
+top:-20px;
+font-size:18px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+/* cupido */
+
+#cupido{
+position:fixed;
+left:-150px;
+top:80px;
+font-size:60px;
+animation:fly 12s linear infinite;
+}
+
+@keyframes fly{
+0%{left:-150px}
+100%{left:110%}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_9cfd0a4a26.mp3">
+</audio>
+
+<div id="cupido">💘🏹</div>
+
+<!-- página 1 -->
+
+<div class="page" id="p1">
+
+<div class="title">Feliz Día de la Mujer</div>
+
+<div class="text">
+
+Hoy no es un día cualquiera,
+hoy es el día para recordar lo extraordinaria que eres.
+
+Admiro profundamente a la mujer fuerte y valiente que vive dentro de ti.
+A esa patrullera que cada día se levanta con coraje, disciplina y un corazón lleno de compromiso para servir y luchar por sus sueños.
+
+Tu valentía me inspira,
+tu dedicación me llena de orgullo,
+y tu forma de enfrentar la vida me demuestra lo increíble que eres.
+
+Pero más allá del uniforme, de la fuerza y del carácter que te define,
+hay algo aún más hermoso: tu corazón.
+
+Un corazón noble, sincero y lleno de amor.
+
+Eres una mujer admirable,
+una mujer que brilla con su propia luz.
+
+Y hoy quiero que recuerdes algo que siempre será verdad:
+
+Eres increíble,
+eres única,
+y te amo con todo mi corazón ❤️
+
+</div>
+
+<div class="next" onclick="next(1)">🏹➜</div>
+
+</div>
+
+<!-- página 2 -->
+
+<div class="page" id="p2">
+
+<div class="title">Para la mujer que amo</div>
+
+<div class="text">
+
+Entre todas las personas que existen en este mundo,
+la vida me regaló la fortuna de encontrarte a ti.
+
+Una mujer que no solo es hermosa por fuera,
+sino que también tiene un alma fuerte, noble y llena de luz.
+
+Tu sonrisa tiene la capacidad de alegrar mis días,
+tu voz me da calma,
+y tu presencia hace que todo se sienta mejor.
+
+Admiro la forma en que luchas por tus sueños,
+la forma en que enfrentas cada reto
+y la valentía con la que sigues adelante incluso cuando las cosas son difíciles.
+
+No solo amo a la mujer que eres hoy,
+también admiro profundamente la persona que estás construyendo cada día.
+
+Estar a tu lado es un privilegio que valoro con todo mi corazón.
+
+</div>
+
+<h2>Te amo más de lo que las palabras pueden explicar ❤️</h2>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="foto1.jpg">
+</div>
+
+<div class="photo">
+<img src="foto2.jpg">
+</div>
+
+<div class="photo">
+<img src="foto3.jpg">
+</div>
+
+</div>
+
+<div class="next" onclick="next(2)">🏹➜</div>
+
+</div>
+
+<!-- página 3 -->
+
+<div class="page" id="p3">
+
+<div class="overlay">
+
+<div class="title">Feliz Día de la Mujer</div>
+
+<div class="text">
+
+Hoy celebro a una mujer extraordinaria.
+
+Una mujer fuerte como pocas,
+valiente frente a cualquier desafío,
+pero al mismo tiempo llena de ternura, sensibilidad y amor.
+
+Eres una mujer que inspira respeto,
+que despierta admiración
+y que merece todo lo bueno que la vida pueda ofrecer.
+
+Nunca olvides lo increíble que eres
+ni lo orgulloso que me siento de ti.
+
+Estoy seguro de algo:
+vas a llegar muy lejos en la vida,
+porque tu corazón, tu valentía y tu determinación no conocen límites.
+
+Gracias por existir.
+Gracias por tu esencia.
+Gracias por ser la mujer que hace que mi corazón sonría.
+
+Feliz Día de la Mujer.
+
+Con todo mi amor para ti,
+hoy y siempre ❤️
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function next(n){
+
+document.getElementById("music").play();
+
+if(n===1){
+document.getElementById("p1").style.transform="translateX(-100%)";
+document.getElementById("p2").style.transform="translateX(0)";
+}
+
+if(n===2){
+document.getElementById("p2").style.transform="translateX(-100%)";
+document.getElementById("p3").style.transform="translateX(0)";
+}
+
+}
+
+/* corazones */
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),6000);
+
+},400);
+
+/* pétalos */
+
+setInterval(()=>{
+
+let petal=document.createElement("div");
+petal.className="petal";
+petal.innerHTML="🌹";
+petal.style.left=Math.random()*100+"vw";
+petal.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>petal.remove(),9000);
+
+},800);
+
+</script>
+
+</body>
+</html>
